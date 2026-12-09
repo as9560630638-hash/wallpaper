@@ -1,0 +1,5 @@
+references/
+CLAUDE_CODE_MASTER_PROMPT.md
+.vercel/
+*.DS_Store
+Thumbs.db
